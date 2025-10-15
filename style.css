@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#loadUser {
+    margin: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#user-info {
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.user-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    flex: 0 0 auto;
+}
+
+.user-card img {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.user-card p {
+    margin: 5px 0;
+}
